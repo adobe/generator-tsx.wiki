@@ -56,4 +56,4 @@ If you disagree with a bug being closed, feel free to post a comment asking for 
 Yes please! But first...
 
 * Post a comment on the bug to let others know you're starting to work on it.
-* Read the [guidelines for contributing code](https://github.com/adobe/generator-tsx/blob/master/CONTRIBUTING.md#contributing-code).
+* Read the [guidelines for contributing code](https://github.com/adobe/generator-tsx/blob/master/.github/CONTRIBUTING.md#contributing-code).
