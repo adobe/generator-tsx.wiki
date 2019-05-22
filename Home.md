@@ -1,7 +1,7 @@
 Welcome to the TSX Yeoman Generator wiki! Here are some resources to help you get started.
 
 * **[Main README](https://github.com/adobe/generator-tsx/blob/master/README.md)** -- please read this first.
-* **[CONTRIBUTING](https://github.com/adobe/generator-tsx/blob/master/CONTRIBUTING.md)**
+* **[CONTRIBUTING](https://github.com/adobe/generator-tsx/blob/master/.github/CONTRIBUTING.md)**
 * Online resources
     * [Yeoman](https://yeoman.io/)
 
