@@ -6,7 +6,7 @@
 - [ ] CSS in JS (awaiting [create-react-app#5224](https://github.com/facebook/create-react-app/issues/5224))
 - [ ] Server-side Rendering
 
-# 0.1.0
+# 0.0.1
 
 - [x] [TypeScript](http://www.typescriptlang.org/)
 - [x] [React](https://reactjs.org/)
