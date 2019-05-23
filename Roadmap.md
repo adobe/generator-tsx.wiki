@@ -2,7 +2,7 @@
 
 # Future
 
-- [ ] CSS in JS (awaiting [create-react-app#5224](https://github.com/facebook/create-react-app/issues/5224))
+- [ ] CSS in JS
 - [ ] Server-side Rendering
 
 # 0.1.0
