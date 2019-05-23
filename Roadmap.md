@@ -1,10 +1,13 @@
-- [x] Feature already available in generator-tsx.
+- [x] Feature already available in TSX generator.
 
 # Future
 
-- [ ] React data fetching
 - [ ] CSS in JS (awaiting [create-react-app#5224](https://github.com/facebook/create-react-app/issues/5224))
 - [ ] Server-side Rendering
+
+# 0.1.0
+
+- [ ] React data fetching
 
 # 0.0.1
 
