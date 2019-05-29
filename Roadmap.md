@@ -1,16 +1,15 @@
 - [x] Feature already available in TSX generator.
 
 # Future
-
-- [ ] CSS in JS
 - [ ] Server-side Rendering
 
-# 0.1.0
-
+# 0.2.0
 - [ ] React data fetching
 
-# 0.0.1
+# 0.1.0
+- [x] CSS in JS [#16](https://github.com/adobe/generator-tsx/pull/16)
 
+# 0.0.1
 - [x] [TypeScript](http://www.typescriptlang.org/)
 - [x] [React](https://reactjs.org/)
    - [x] [CRA](https://facebook.github.io/create-react-app/)
