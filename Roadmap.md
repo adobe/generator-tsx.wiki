@@ -4,7 +4,7 @@
 - [ ] Server-side Rendering
 
 # 0.2.0
-- [ ] React data fetching
+- [x] React data fetching [#21](https://github.com/adobe/generator-tsx/pull/21)
 
 # 0.1.0
 - [x] CSS in JS [#16](https://github.com/adobe/generator-tsx/pull/16)
