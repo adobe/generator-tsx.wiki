@@ -5,6 +5,8 @@ TBD
 
 # 0.3.0
 - [x] Server-side Rendering
+- [x] Theme context, live switching and persistence.
+- [x] Live locale switching.
 
 # 0.2.0
 - [x] React data fetching [#21](https://github.com/adobe/generator-tsx/pull/21)
