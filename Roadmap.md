@@ -4,7 +4,7 @@
 TBD
 
 # 0.3.0
-- [x] Server-side Rendering
+- [x] Partial Server-side Rendering (SSR) support.
 - [x] Theme context, live switching and persistence.
 - [x] Live locale switching.
 
